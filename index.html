@@ -4,6 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ubaidullah_BaLoch">
+<meta name="copyright" content="© 2026 UMRANI TV">
+<meta name="robots" content="index, follow">
 <title>𓆩UM꧊ꝛ͢𓂃aNi𖡼 ȶꪜ</title>
 
 <style>
@@ -77,6 +80,28 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   to{opacity:1;transform:translateY(0) scale(1)}
 }
 
+/* COPYRIGHT FOOTER */
+.copyright{
+  position:relative;
+  z-index:3;
+  width:100%;
+  text-align:center;
+  padding:20px 12px;
+  margin-top:25px;
+  color:#aaa;
+  font-size:12px;
+  line-height:1.8;
+  border-top:1px solid #00eaff55;
+  background:#050505;
+}
+.copyright p{margin:4px 0}
+.copyright p:first-child{
+  color:#00eaff;
+  font-weight:bold;
+  font-size:14px;
+}
+.copyright strong{color:#ffcc00}
+
 /* ANIMATED TEXT FILL */
 @keyframes aitf{
   0%{background-position:0% 50%}
@@ -100,32 +125,27 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   z-index:4;pointer-events:none
 }
 
-/* WELCOME TO UMRANI TV ANIMATION */
+/* WELCOME ANIMATION */
 .welcome{
   position:absolute;z-index:6;top:7%;left:50%;
   transform:translateX(-50%);width:94%;
   text-align:center;font-weight:900;
   font-size:clamp(20px,4.8vw,38px);
   line-height:1.5;
-
   background:url("https://i.ibb.co/RDTnNrT/animated-text-fill.png") repeat-y;
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
-
   filter:drop-shadow(0 0 8px #ff4fb8)
          drop-shadow(0 0 18px #ff1493)
          drop-shadow(0 0 30px #ff69b4);
-
   animation:aitf 25s linear infinite,
             welcomeMove 2s ease-in-out infinite alternate
 }
-
 @keyframes welcomeMove{
   from{transform:translateX(-50%) scale(1)}
   to{transform:translateX(-50%) scale(1.05)}
 }
-
 .japanese{
   position:absolute;z-index:5;right:3%;top:25%;
   writing-mode:vertical-rl;text-orientation:upright;
@@ -133,7 +153,6 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   color:#fff0fa;text-shadow:0 0 12px #ff65bb;
   opacity:.9
 }
-
 .intro-loading{
   position:absolute;z-index:7;bottom:15px;left:0;width:100%;
   text-align:center;font-size:14px;color:white;
@@ -151,24 +170,19 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   text-align:center;
   font-size:clamp(25px,6vw,40px);
   margin:18px 0 25px;
-
   background:url("https://i.ibb.co/RDTnNrT/animated-text-fill.png") repeat-y;
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
-
   filter:drop-shadow(0 0 10px #00eaff)
          drop-shadow(0 0 20px #ff00ff);
-
   animation:aitf 25s linear infinite,
             headingMove 2.5s ease-in-out infinite alternate;
 }
-
 @keyframes headingMove{
   from{transform:scale(1)}
   to{transform:scale(1.035)}
 }
-
 .back-btn{
   align-self:flex-start;padding:10px 17px;
   border:1px solid #00eaff;border-radius:9px;
@@ -244,13 +258,16 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   <section class="owner-panel" id="owner-panel" aria-label="Website owner profile">
     <img class="owner-photo" src="ubaid.jpg" alt="Website owner photo"
       onerror="this.onerror=null;this.src='https://placehold.co/400x400/171820/00eaff?text=Check+Photo+Filename'">
-    <h2 class="owner-name">𓆩❍Ꮿη̽e꧊ꝛ͢𓂃𖡼</h2>
+
+    <h2 class="owner-name">Ubaidullah_BaLoch</h2>
+    <p class="owner-caption">Official Owner of UMRANI TV</p>
+
     <a class="owner-caption"
        href="https://whatsapp.com/channel/0029VbDjiNDBPzjYfUnIlK3Y"
        target="_blank"
        rel="noopener noreferrer"
-       style="display:inline-block;text-decoration:none;color:#ddd;cursor:pointer;">
-      ❤️‍🩹Uᗷ𝐀i𝘿֟፝U꧊ ꧊𝐀 H_ᗷ𝐀꧊och🪽
+       style="display:inline-block;text-decoration:none;color:#ddd;cursor:pointer;margin-top:10px">
+      ❤️‍🩹 ❤️‍🩹Uᗷ𝐀i𝘿֟፝U꧊ ꧊𝐀 H_ᗷ𝐀꧊och🪽 
     </a>
   </section>
 </main>
@@ -264,7 +281,6 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
   </div>
 
   <div class="japanese">> 🪽 ❤️‍🩹</div>
-
   <div class="intro-loading">🌸 Loading Channels... 🌸</div>
 </section>
 
@@ -296,6 +312,14 @@ button.btn-owner{border-color:#ff55e8;color:#ff8cf0}
     <video id="tvPlayer" controls playsinline></video>
   </div>
 </section>
+
+<!-- COPYRIGHT FOOTER -->
+<footer class="copyright">
+  <p>© 2026 UMRANI TV</p>
+  <p>Owned &amp; Managed By: <strong>Ubaidullah_BaLoch</strong></p>
+  <p>All Rights Reserved.</p>
+  <p>Unauthorized Copying or Reuse of Branding is Prohibited.</p>
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 <script src="channels.js"></script>
